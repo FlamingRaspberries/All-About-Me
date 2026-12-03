@@ -4,8 +4,8 @@ body{
 
 .project-section {
     background-color: rgb(131, 173, 124);
-    padding: 30px;
-    margin: 20px 0;
+    padding: 20px;
+    margin: 50px 0;
     border: 2px soild rgb(89, 129, 83);
     border-radius: 10px;
 
@@ -20,9 +20,9 @@ body{
 
 .project-box {
     background-color: rgb(255, 248, 191);
-    padding: 20px;
+    padding: 10px;
     border: 2px solid rgb(255, 245, 169);
-    border-radius: 8px;
+    border-radius: 25px;
     flex: 1 1 180;
     
 }
