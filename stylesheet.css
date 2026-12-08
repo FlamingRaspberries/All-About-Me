@@ -49,8 +49,8 @@ button {
 }
 
 .duck {
-    width: 150px;
-    height: 150px;
+    width: 200px;
+    height: 200px;
     border: 4px soild rgb(189, 139, 83);
     border-radius: 12px;
 }
