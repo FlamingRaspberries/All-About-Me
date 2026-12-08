@@ -47,3 +47,16 @@ button {
     font-size: 10px;
     cursor: pointer;
 }
+.duck{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.duck img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border: soild rgb(189, 139, 83);
+    border-radius: 12px;
+}
